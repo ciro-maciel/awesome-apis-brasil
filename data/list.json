@@ -148,6 +148,18 @@
                     "added": "2026-11-10"
                 },
                 {
+                    "name": "brapi",
+                    "url": "https://brapi.dev/",
+                    "description": "Cotações, histórico, dividendos e fundamentos de ações, FIIs e ETFs da B3, além de fundos e indicadores macro, com plano grátis de 15 mil requisições por mês e dados com atraso.",
+                    "tags": [
+                        "gratis",
+                        "pago",
+                        "api",
+                        "sdk"
+                    ],
+                    "added": "2026-11-30"
+                },
+                {
                     "name": "Dados abertos do Banco Central",
                     "url": "https://dadosabertos.bcb.gov.br/",
                     "description": "O portal de dados do BCB, com séries de juros, câmbio, crédito e Pix.",
