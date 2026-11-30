@@ -150,7 +150,7 @@
                 {
                     "name": "brapi",
                     "url": "https://brapi.dev/",
-                    "description": "Cotações, histórico, dividendos e fundamentos de ações, FIIs e ETFs da B3, além de fundos e indicadores macro, com plano grátis de 15 mil requisições por mês e dados com atraso.",
+                    "description": "Cotações, histórico, dividendos e fundamentos de ações, FIIs e ETFs da B3, além de fundos e indicadores macro, com plano grátis de 1.000 requisições por mês e dados com atraso.",
                     "tags": [
                         "gratis",
                         "pago",
