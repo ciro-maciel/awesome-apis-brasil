@@ -34,6 +34,16 @@
                     "added": "2026-11-10"
                 },
                 {
+                    "name": "getByte",
+                    "url": "https://getbyte.co/apis",
+                    "description": "Consultas de placa de veículo, CPF e CNPJ numa API cobrada por consulta, com servidor MCP para assistentes de IA.",
+                    "tags": [
+                        "pago",
+                        "api"
+                    ],
+                    "added": "2026-12-05"
+                },
+                {
                     "name": "Invertexto API",
                     "url": "https://api.invertexto.com/",
                     "description": "Feriados, CEP, CNPJ, validação de documentos e outros utilitários, com token grátis.",
