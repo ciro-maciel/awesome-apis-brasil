@@ -170,6 +170,17 @@
                     "added": "2026-11-10"
                 },
                 {
+                    "name": "Quorify API fiscal",
+                    "url": "https://quorifyapp.com.br/api-fiscal",
+                    "description": "Cálculos de folha e tributos de 2026: salário líquido, férias, 13º, rescisão, seguro-desemprego, DAS-MEI, DRE e ITBI, com OpenAPI 3.1.",
+                    "tags": [
+                        "gratis",
+                        "pago",
+                        "api"
+                    ],
+                    "added": "2026-12-13"
+                },
+                {
                     "name": "SGS do Banco Central",
                     "url": "https://www3.bcb.gov.br/sgspub/",
                     "description": "O Sistema Gerenciador de Séries Temporais: Selic, IPCA, câmbio e milhares de séries.",
