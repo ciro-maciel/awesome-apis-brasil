@@ -328,6 +328,18 @@
             "description": "Em ordem alfabética.",
             "items": [
                 {
+                    "name": "Feriados Municipais BR",
+                    "url": "https://github.com/phsa7/feriados-municipais-br",
+                    "description": "Feriados municipais por código IBGE, com a lei de cada um, em JSON aberto, npm e PyPI; também calcula dias úteis.",
+                    "tags": [
+                        "gratis",
+                        "api",
+                        "sdk",
+                        "codigo-aberto"
+                    ],
+                    "added": "2026-12-14"
+                },
+                {
                     "name": "Nager.Date",
                     "url": "https://date.nager.at/",
                     "description": "Feriados nacionais de mais de 100 países, inclusive o Brasil, em API aberta.",
